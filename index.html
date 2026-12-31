@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07090d">
+  <meta name="description" content="PROJECT JARVIS is an independent effort to build a practical, voice-controlled personal AI assistant for desktop computers.">
+  <title>PROJECT JARVIS — Independent AI Assistant Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#07090d;--panel:#0c1119;--line:#1b2c40;--blue:#168cff;--cyan:#48c8ff;--text:#e8edf4;--muted:#9aa8b8;--silver:#c6ced8;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#10253b 0,transparent 48%),var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}a:hover{color:var(--cyan)}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}.mono{font-family:"DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}.topline{height:2px;background:linear-gradient(90deg,transparent,var(--blue),var(--cyan),transparent);box-shadow:0 0 18px #168cff66}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #182535}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.13em}.brand-mark{width:34px;height:34px;border:1px solid #318fd7;border-radius:50%;display:grid;place-items:center;color:var(--cyan);font-family:"DM Mono",monospace;box-shadow:0 0 16px #168cff44}.links{display:flex;gap:27px;color:#aab7c7;font-size:13px}.links a{transition:.2s}.hero{min-height:510px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:28px;padding:65px 0 55px}.eyebrow{color:var(--cyan);font-size:11px}.hero h1{font-size:clamp(48px,7vw,84px);line-height:.98;letter-spacing:-.065em;margin:18px 0 20px;font-weight:800}.hero h1 span{display:block;color:transparent;background:linear-gradient(100deg,#f0f3f7 5%,#8296aa 48%,#36aaff 95%);background-clip:text}.lead{font-size:17px;color:#b1bdca;max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border:1px solid #267dc1;border-radius:4px;background:linear-gradient(180deg,#1175c9,#08477f);font-size:13px;font-weight:700;box-shadow:0 0 24px #087bda24}.btn.secondary{background:#0b1119;border-color:#34475b;color:#dce6ef;box-shadow:none}.hero-art{position:relative;display:grid;place-items:center;min-height:310px}.hero-art:before{content:"";position:absolute;width:280px;height:280px;border:1px solid #167bc455;border-radius:50%;box-shadow:0 0 55px #0879d52b,inset 0 0 50px #0879d51b}.hero-art:after{content:"";position:absolute;width:340px;height:1px;background:linear-gradient(90deg,transparent,#168cff,transparent);box-shadow:0 0 18px #168cff}.hero-art img{width:min(100%,430px);height:auto;position:relative;z-index:1;filter:drop-shadow(0 0 18px #168cff2a)}.section{padding:76px 0;border-top:1px solid #172536}.section-head{margin-bottom:30px}.kicker{font-size:10px;color:var(--cyan)}h2{font-size:clamp(27px,4vw,40px);letter-spacing:-.04em;margin:8px 0 10px}.sub{color:var(--muted);max-width:680px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:23px;background:linear-gradient(145deg,#101722,#090e15);border:1px solid var(--line);border-radius:6px;min-height:170px}.card .num{font:12px "DM Mono",monospace;color:var(--cyan)}.card h3{font-size:16px;margin:15px 0 7px}.card p{font-size:13px;color:var(--muted);margin:0}.roadmap{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.road{padding:15px 17px;border:1px solid var(--line);background:#0a1018;display:flex;gap:13px;align-items:flex-start}.dot{width:8px;height:8px;margin-top:8px;border-radius:50%;background:#329fe9;box-shadow:0 0 10px #168cff}.road strong{display:block;font-size:14px}.road small{color:var(--muted)}.note{margin-top:18px;color:#91a0b1;font-size:12px;border-left:2px solid #267dc1;padding:10px 14px;background:#0a111a}.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{padding:25px;border:1px solid var(--line);background:#0b1119;border-radius:6px}.panel h3{margin:0 0 8px}.panel p{color:var(--muted);font-size:14px}.support{background:linear-gradient(120deg,#0c1826,#0a0e15 65%);border:1px solid #1c4261;padding:34px;border-radius:7px;display:flex;align-items:center;justify-content:space-between;gap:28px}.support p{color:#aab8c7;max-width:680px;margin-bottom:0}.footer{padding:30px 0 45px;color:#778696;font-size:12px;border-top:1px solid #172536}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.fine{font-size:11px;color:#748395;margin-top:15px}
+    @media(max-width:760px){.links{gap:13px;font-size:11px}.hero{grid-template-columns:1fr;padding:52px 0 35px}.hero-art{min-height:220px}.hero-art:before{width:200px;height:200px}.hero-art:after{width:250px}.hero-art img{max-width:340px}.grid{grid-template-columns:1fr}.roadmap,.split{grid-template-columns:1fr}.support{align-items:flex-start;flex-direction:column}.nav{height:68px}.brand{font-size:12px}.links a:nth-child(3){display:none}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="wrap nav">
+    <a class="brand" href="#home"><span class="brand-mark">J</span><span>PROJECT JARVIS</span></a>
+    <nav class="links" aria-label="Main navigation"><a href="#vision">Vision</a><a href="#roadmap">Roadmap</a><a href="#about">About</a><a href="#support">Support</a></nav>
+  </header>
+  <main>
+    <section class="wrap hero" id="home">
+      <div>
+        <div class="mono eyebrow">Independent AI assistant development</div>
+        <h1>AN IDEA TODAY.<span>A CAPABLE ASSISTANT TOMORROW.</span></h1>
+        <p class="lead">Exploring how an intelligent, voice-controlled assistant can make a personal computer more useful — through practical AI, local capabilities and thoughtful automation.</p>
+        <div class="actions"><a class="btn" href="#vision">Explore the project</a><a class="btn secondary" href="https://github.com/project-jarvis-ai" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+      </div>
+      <div class="hero-art"><img src="assets/jarvis-logo.png" alt="PROJECT JARVIS metallic wordmark"></div>
+    </section>
+
+    <section class="section" id="vision"><div class="wrap">
+      <div class="section-head"><div class="mono kicker">01 / The vision</div><h2>A personal assistant, built from the ground up.</h2><p class="sub">PROJECT JARVIS is an independent software initiative focused on a practical desktop assistant that can understand requests and help carry out everyday computer tasks.</p></div>
+      <div class="grid">
+        <article class="card"><div class="num">CAPABILITY 01</div><h3>Natural interaction</h3><p>Understand everyday language and make interaction through voice and text feel straightforward.</p></article>
+        <article class="card"><div class="num">CAPABILITY 02</div><h3>Computer assistance</h3><p>Work towards useful desktop actions such as opening applications, finding files and managing folders.</p></article>
+        <article class="card"><div class="num">CAPABILITY 03</div><h3>Practical automation</h3><p>Explore ways to reduce repetitive work while keeping actions understandable and under user control.</p></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="roadmap"><div class="wrap">
+      <div class="section-head"><div class="mono kicker">02 / Development direction</div><h2>Built in stages. Tested as we go.</h2><p class="sub">The following are development goals, not claims of completed functionality.</p></div>
+      <div class="roadmap">
+        <div class="road"><span class="dot"></span><div><strong>Core AI interaction</strong><small>Conversation flow and request handling.</small></div></div>
+        <div class="road"><span class="dot"></span><div><strong>Voice input</strong><small>Speech recognition and hands-free interaction.</small></div></div>
+        <div class="road"><span class="dot"></span><div><strong>Natural voice responses</strong><small>Clear spoken responses and language support.</small></div></div>
+        <div class="road"><span class="dot"></span><div><strong>Application and file tasks</strong><small>Useful, permission-aware desktop operations.</small></div></div>
+        <div class="road"><span class="dot"></span><div><strong>Computer automation</strong><small>Reliable workflows with user control.</small></div></div>
+        <div class="road"><span class="dot"></span><div><strong>Context and memory</strong><small>More helpful continuity across interactions.</small></div></div>
+      </div>
+      <div class="note">The project aims to support English and Hindi interaction. Features will be added only as they are implemented and tested.</div>
+    </div></section>
+
+    <section class="section" id="about"><div class="wrap">
+      <div class="section-head"><div class="mono kicker">03 / About the initiative</div><h2>Independent development. Honest progress.</h2></div>
+      <div class="split">
+        <div class="panel"><h3>Why this project exists</h3><p>Building and testing capable AI software takes time and suitable hardware. This initiative explores what an independent developer can build with lightweight technologies and accessible tools, while gradually improving its development environment.</p></div>
+        <div class="panel"><h3>Previous work</h3><p>Monk Creatives is an earlier independent software project. It represents previous experience releasing software and learning from the process of building for real users.</p><a class="mono kicker" href="https://monk-creatives.vercel.app" target="_blank" rel="noopener">Explore Monk Creatives ↗</a></div>
+      </div>
+    </div></section>
+
+    <section class="section" id="support"><div class="wrap">
+      <div class="support"><div><div class="mono kicker">04 / Support independent development</div><h2>Help make the next step possible.</h2><p>If you appreciate the idea behind PROJECT JARVIS, voluntary support can help with the hardware and resources needed to develop and test it. There is no obligation to contribute. Sharing the project or following its progress is appreciated too.</p><p class="fine">This is an early-stage project. Contributions support development; they do not purchase a product or guarantee a particular outcome.</p></div><span class="btn" aria-label="Support information will be added soon">Support details coming soon</span></div>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span class="mono">PROJECT JARVIS · Independent AI Development</span><span><a href="https://github.com/project-jarvis-ai" target="_blank" rel="noopener">GitHub</a> · <a href="https://monk-creatives.vercel.app" target="_blank" rel="noopener">Monk Creatives</a></span></div></footer>
+</body>
+</html>
